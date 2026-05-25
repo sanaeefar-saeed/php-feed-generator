@@ -1,0 +1,34 @@
+{
+    "name": "saeed/feed-generator",
+    "description": "Framework-agnostic PHP library to generate Google Shopping and Meta (Facebook) product feeds as XML or CSV.",
+    "type": "library",
+    "keywords": ["feed", "google-shopping", "merchant-center", "meta", "ecommerce", "magento", "xml", "csv"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Saeed Sanaeefar",
+            "email": "sanaeefar.saeed@gmail.com",
+            "role": "Senior Magento & Headless Commerce Engineer"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "ext-dom": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5",
+        "friendsofphp/php-cs-fixer": "^3.50"
+    },
+    "autoload": {
+        "psr-4": { "Saeed\\FeedGenerator\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "Saeed\\FeedGenerator\\Tests\\": "tests/" }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "cs": "php-cs-fixer fix --dry-run --diff"
+    },
+    "config": { "sort-packages": true },
+    "minimum-stability": "stable"
+}
